@@ -64,73 +64,41 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-Grades.com provides an AI‑powered platform that helps businesses generate, manage, market, and analyze online reviews. The service offers tools for review collection, sentiment analysis, and publishing across multiple channels, aiming to improve brand reputation and customer engagement. With plans starting at $29 per month, it targets small to medium enterprises seeking automated review management solutions.
+Grades.com is a review management platform for businesses and agencies. Its Reviews API v1 and hosted Reviews MCP server read and search reviews from Google, Facebook, Trustpilot and other review sites, draft and post replies, send review requests by email or text, report ratings and AI Reputation results, and deliver signed webhooks when a review arrives or changes. Access uses scoped secret API keys, OAuth 2.1, or a publishable key for public review data.
 
-**Areas:** Company · Reviews · AI · Reputation · SaaS
+**Areas:** Company · Reviews · Reputation Management · Artificial Intelligence · Software-as-a-Service · Marketing · Webhooks · MCP
 
 ## Grades.com on APIs.io
 
 Everything profiled for Grades.com is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/grades-com/](https://apis.io/providers/grades-com/)** — or go straight to one of the APIs or properties below.
 
-### APIs (57)
+### APIs (25)
 
 - [Grades.com Account API](https://apis.io/apis/grades-com/grades-com-account-api/) — The signed-in user or the key's owner: who you are and which businesses you can reach.
-- [Grades.com Achievements API](https://apis.io/apis/grades-com/grades-com-achievements-api/) — Achievements: count milestones of a business (session).
 - [Grades.com Agencies API](https://apis.io/apis/grades-com/grades-com-agencies-api/) — Agency accounts: client businesses, members and the agency plan.
-- [Grades.com Agent API](https://apis.io/apis/grades-com/grades-com-agent-api/) — AI agent for the dashboard (session); same payloads as API v1.
-- [Grades.com AI Reply API](https://apis.io/apis/grades-com/grades-com-aireply-api/) — AIReply
 - [Grades.com Alerts API](https://apis.io/apis/grades-com/grades-com-alerts-api/) — Alerts about new and low-rated reviews (Premium).
-- [Grades.com Assistant API](https://apis.io/apis/grades-com/grades-com-assistant-api/) — The dashboard assistant (session).
-- [Grades.com Billing API](https://apis.io/apis/grades-com/grades-com-billing-api/) — Plans, trials and Stripe billing of a location (dashboard session).
-- [Grades.com Browser worker API](https://apis.io/apis/grades-com/grades-com-browser-worker-api/) — Grades.com's own browser worker only. Not available to customer keys.
-- [Grades.com Browser Sessions API](https://apis.io/apis/grades-com/grades-com-browsersessions-api/) — Connected review-site accounts (review agent v2); same payloads as API v1.
-- [Grades.com Business connected apps API](https://apis.io/apis/grades-com/grades-com-business-connected-apps-api/) — Apps and API keys connected to a business (session, owners and admins).
-- [Grades.com Business webhooks API](https://apis.io/apis/grades-com/grades-com-business-webhooks-api/) — Webhooks of a business: test event, delivery log (session, owners and admins).
 - [Grades.com Businesses and locations API](https://apis.io/apis/grades-com/grades-com-businesses-and-locations-api/) — Your businesses (companies, by uuid), their locations, settings and permissions. Scopes `companies:read` / `companies:write`.
-- [Grades.com Celebration posts API](https://apis.io/apis/grades-com/grades-com-celebration-posts-api/) — Celebration posts: ready-to-share social posts of milestones, awards and grades.
-- [Grades.com Company API](https://apis.io/apis/grades-com/grades-com-company-api/) — Dashboard session: the user's businesses, their details, logo and AI settings.
-- [Grades.com Company Users API](https://apis.io/apis/grades-com/grades-com-company-users-api/) — Company Users
 - [Grades.com Competitor Map API](https://apis.io/apis/grades-com/grades-com-competitor-map-api/) — Your competitors and how you compare.
-- [Grades.com Connections API](https://apis.io/apis/grades-com/grades-com-connections-api/) — Connections and the Needs attention banner (session).
 - [Grades.com Directory API](https://apis.io/apis/grades-com/grades-com-directory-api/) — The public directory at reviews.grades.com: profiles, search, rankings, and your own listing. Scope `directory:read`.
-- [Grades.com Discovery API](https://apis.io/apis/grades-com/grades-com-discovery-api/) — Source discovery for the dashboard (session); same payloads as API v1.
-- [Grades.com Dispute extension API](https://apis.io/apis/grades-com/grades-com-dispute-extension-api/) — The Grades.com browser extension that files approved Review Disputes reports in the owner's own browser.
 - [Grades.com Feedback API](https://apis.io/apis/grades-com/grades-com-feedback-api/) — Bug reports and feature requests you sent us.
-- [Grades.com Grades.com AI API](https://apis.io/apis/grades-com/grades-com-grades-com-ai-api/) — Grades.com AI: the reply and report queue (drafts, approvals), its rules and settings, connected review-site accounts, and questions to Grades.com AI.
-- [Grades.com Hub API](https://apis.io/apis/grades-com/grades-com-hub-api/) — SmartSites Client Hub service keys only. Not available to customer keys.
-- [Grades.com Hub Link Requests API](https://apis.io/apis/grades-com/grades-com-hublinkrequests-api/) — HubLinkRequests
-- [Grades.com Impersonation Watch API](https://apis.io/apis/grades-com/grades-com-impersonation-watch-api/) — Hidden beta, enabled per business by Grades.com: sites that copy a business's name. Not part of the public reference.
+- [Grades.com AI API](https://apis.io/apis/grades-com/grades-com-grades-com-ai-api/) — Grades.com AI: the reply and report queue (drafts, approvals), its rules and settings, connected review-site accounts, and questions to Grades.com AI.
 - [Grades.com Imports API](https://apis.io/apis/grades-com/grades-com-imports-api/) — Bring your review history and customer list over from another platform (an export file from Birdeye, Podium or any CSV / Excel file): upload, check the…
-- [Grades.com Insights API](https://apis.io/apis/grades-com/grades-com-insights-api/) — Review Insights for the dashboard (session); same payload as API v1.
 - [Grades.com Integrations and exports API](https://apis.io/apis/grades-com/grades-com-integrations-and-exports-api/) — Job-done connectors, integration keys, CSV / Google Sheets / BigQuery exports, Slack and Google Chat hooks and Ask from your invoices (the email-trigger…
-- [Grades.com Menu API](https://apis.io/apis/grades-com/grades-com-menu-api/) — The dashboard menu (session).
-- [Grades.com Notification API](https://apis.io/apis/grades-com/grades-com-notification-api/) — Dashboard session: the signed-in user's notifications and their settings.
 - [Grades.com Plan and billing API](https://apis.io/apis/grades-com/grades-com-plan-and-billing-api/) — The location's plan, trial and plan changes.
-- [Grades.com Platform admin API](https://apis.io/apis/grades-com/grades-com-platform-admin-api/) — Grades.com staff only (platform super admins). Not available to customer keys.
 - [Grades.com Public reviews API](https://apis.io/apis/grades-com/grades-com-public-reviews-api-api/) — Reviews and the rating summary for your website, with a publishable key (`gk_pub_...`): only reviews you have not hidden, never Yelp text, cacheable, CORS open.
-- [Grades.com Publishable Key API](https://apis.io/apis/grades-com/grades-com-publishablekey-api/) — Publishable keys for the public reviews API.
-- [Grades.com Radar API](https://apis.io/apis/grades-com/grades-com-radar-api/) — Review radar for the dashboard (session); same payloads as API v1.
-- [Grades.com Referrals API](https://apis.io/apis/grades-com/grades-com-referrals-api/) — The referral program of a business (session, owners and admins).
-- [Grades.com Reply Drafts API](https://apis.io/apis/grades-com/grades-com-replydrafts-api/) — Reply drafts saved by team members (session).
 - [Grades.com Reports API](https://apis.io/apis/grades-com/grades-com-reports-api/) — Flat tables for reporting and BI tools (Looker Studio, Power BI, Excel). Scope `reviews:read`.
-- [Grades.com Review API](https://apis.io/apis/grades-com/grades-com-review-api/) — Dashboard session: a business's reviews, their history, export and statistics.
 - [Grades.com Review Disputes API](https://apis.io/apis/grades-com/grades-com-review-disputes-api/) — Customer cases: unhappy reviewers you follow up with (never contacts the review site), and the business's own dispute decisions: answer a dispute's…
 - [Grades.com Review Monitoring API](https://apis.io/apis/grades-com/grades-com-review-monitoring-api/) — Review pages about you found on the web and what AI assistants say about you (AI Reputation).
 - [Grades.com Review pages API](https://apis.io/apis/grades-com/grades-com-review-pages-api/) — Your review page (the link you send customers) and Reviews on Grades.com.
 - [Grades.com Review requests API](https://apis.io/apis/grades-com/grades-com-review-requests-api/) — Contacts, review requests and campaigns. Same message for every customer (no review gating, 16 CFR 465). Text messages: on plans that include them, only to…
 - [Grades.com Review sources API](https://apis.io/apis/grades-com/grades-com-review-sources-api/) — The review sites connected to a business, source discovery and the review-site catalog.
 - [Grades.com Review widgets and feeds API](https://apis.io/apis/grades-com/grades-com-review-widgets-and-feeds-api/) — Saved widgets, the Review Showcase, the AI widget summary and the RSS / Atom / JSON review feeds.
-- [Grades.com Review Pages API](https://apis.io/apis/grades-com/grades-com-reviewpages-api/) — Review pages for the dashboard (session); same payloads as API v1.
-- [Grades.com Review Reply API](https://apis.io/apis/grades-com/grades-com-reviewreply-api/) — ReviewReply
 - [Grades.com Reviews API](https://apis.io/apis/grades-com/grades-com-reviews-api/) — Reviews from every connected site: list, search, history, stats, strengths, tags, flags, replies, AI reply drafts and hiding. Scopes `reviews:read` /…
-- [Grades.com Reviews Source API](https://apis.io/apis/grades-com/grades-com-reviewssource-api/) — Dashboard session: the review sites connected to a business.
-- [Grades.com Scheduled reports API](https://apis.io/apis/grades-com/grades-com-scheduled-reports-api/) — Scheduled reports and their PDFs (dashboard session).
-- [Grades.com Showcase API](https://apis.io/apis/grades-com/grades-com-showcase-api/) — Review Showcase for the dashboard (session); same payloads as API v1.
 - [Grades.com Social Posts API](https://apis.io/apis/grades-com/grades-com-social-posts-api/) — Ready-to-share posts made from a review, a milestone, an award or a grade.
 - [Grades.com Team API](https://apis.io/apis/grades-com/grades-com-team-api/) — Members of a business and their roles.
-- [Grades.com User API](https://apis.io/apis/grades-com/grades-com-user-api/) — Dashboard session: sign-in, sign-up, password reset, sign-out and the signed-in user's profile.
 - [Grades.com Webhooks API](https://apis.io/apis/grades-com/grades-com-webhooks-api/) — HTTPS endpoints that receive signed events (review.created, review.replied...). Scope `reviews:write`.
-- [Grades.com API Key API](https://apis.io/apis/grades-com/grades-com-api-key-api/) — Secret API keys of the signed-in user.
+- [Grades.com Reviews MCP](https://apis.io/apis/grades-com/reviews-mcp/) — Hosted Model Context Protocol server over Streamable HTTP with OAuth 2.1 sign-in (or a Grades.com API key) that lets Claude, ChatGPT, Cursor and other AI…
+- [Grades.com Impersonation Watch API](https://apis.io/apis/grades-com/grades-com-impersonation-watch-api/) — Hidden beta, enabled per business by Grades.com: sites that copy a business's name. Not part of the public reference.
 
 ### Published properties
 
@@ -148,22 +116,48 @@ Which operations an agent can call, which act, and which need a human in the loo
 
 - [Grades.com Agentic Access](https://apis.io/agentic-access/grades-com/grades-com-agentic-access/)
 
-#### JSON Schema (6)
+#### JSON Schema (104)
 
 The data models the API reads and writes.
 
 - [Billing](https://apis.io/schemas/grades-com/grades-com-billing/)
+- [BillingChangePreview](https://apis.io/schemas/grades-com/grades-com-billing-change-preview/)
+- [BillingChangeRequest](https://apis.io/schemas/grades-com/grades-com-billing-change-request/)
+- [BillingQuote](https://apis.io/schemas/grades-com/grades-com-billing-quote/)
+- [V1Agency](https://apis.io/schemas/grades-com/grades-com-v1-agency/)
+- [V1AgencyBilling](https://apis.io/schemas/grades-com/grades-com-v1-agency-billing/)
+- [V1AgencyClient](https://apis.io/schemas/grades-com/grades-com-v1-agency-client/)
+- [V1AgencyClientInvitation](https://apis.io/schemas/grades-com/grades-com-v1-agency-client-invitation/)
 - [V1AgentAction](https://apis.io/schemas/grades-com/grades-com-v1-agent-action/)
+- [V1AgentPolicyCheck](https://apis.io/schemas/grades-com/grades-com-v1-agent-policy-check/)
+- [V1AgentSettings](https://apis.io/schemas/grades-com/grades-com-v1-agent-settings/)
+- [V1AgentSettingsUpdate](https://apis.io/schemas/grades-com/grades-com-v1-agent-settings-update/)
+- [V1AiAnswer](https://apis.io/schemas/grades-com/grades-com-v1-ai-answer/)
 - [V1AiPerception](https://apis.io/schemas/grades-com/grades-com-v1-ai-perception/)
-- [V1Review](https://apis.io/schemas/grades-com/grades-com-v1-review/)
-- [V1ReviewInsights](https://apis.io/schemas/grades-com/grades-com-v1-review-insights/)
-- [V1ReviewPage](https://apis.io/schemas/grades-com/grades-com-v1-review-page/)
+- [V1AiPerceptionMeta](https://apis.io/schemas/grades-com/grades-com-v1-ai-perception-meta/)
+- [V1AiQuestion](https://apis.io/schemas/grades-com/grades-com-v1-ai-question/)
+- [V1AlertEvent](https://apis.io/schemas/grades-com/grades-com-v1-alert-event/)
+- [V1AlertSettings](https://apis.io/schemas/grades-com/grades-com-v1-alert-settings/)
+- [V1BigQueryExport](https://apis.io/schemas/grades-com/grades-com-v1-big-query-export/)
+- [V1BrowserConnectAttempt](https://apis.io/schemas/grades-com/grades-com-v1-browser-connect-attempt/)
+- [V1BrowserSession](https://apis.io/schemas/grades-com/grades-com-v1-browser-session/)
+- [V1CelebrationPublication](https://apis.io/schemas/grades-com/grades-com-v1-celebration-publication/)
+- [V1CelebrationSettings](https://apis.io/schemas/grades-com/grades-com-v1-celebration-settings/)
+- [V1ChatHook](https://apis.io/schemas/grades-com/grades-com-v1-chat-hook/)
+- [V1Company](https://apis.io/schemas/grades-com/grades-com-v1-company/)
+- …and 79 more published on APIs.io
 
 #### JSON-LD (1)
 
 Linked-data contexts for the provider's vocabulary.
 
 - [Grades Com Context](https://apis.io/jsonld/grades-com/grades-com-context/)
+
+#### Overlays (1)
+
+OpenAPI overlays, including conversational phrasing for each operation.
+
+- [Grades.com Reviews Api Overlay](https://apis.io/overlays/grades-com/grades-com-reviews-api-overlay/)
 
 #### Governance rules (1)
 
@@ -206,41 +200,43 @@ Links to the company's own pages. This repository publishes no copy of their spe
 - [Getting started](https://www.grades.com/developers/quickstart)
 - [API reference](https://www.grades.com/developers/reference)
 - [Pricing](https://www.grades.com/pricing)
+- [Sign up](https://www.grades.com/register)
 - [Support](https://www.grades.com/help)
 - [Changelog](https://www.grades.com/whats-new)
 - [Security](https://www.grades.com/security)
 - [Terms of service](https://www.grades.com/terms)
 - [Privacy policy](https://www.grades.com/privacy-policy)
+- [GitHub](https://github.com/smart-sites)
 - [Status](https://status.grades.com/)
 
 ## API Evangelist rating
 
-**Kin Score 70.0** — exemplar · rubric 0.30.0 · scored 2026-12-15
+**Kin Score 81.5** — exemplar · rubric 0.30.0 · scored 2026-12-24
 
 | Facet | Score |
 |---|---|
 | Discoverability | 83.9 |
-| Contract quality | 69.4 |
-| Contract governance | 79.1 |
-| Operational transparency | 71.0 |
-| Developer ergonomics | 51.7 |
-| Access clarity | 59.1 |
+| Contract quality | 73.2 |
+| Contract governance | 22.0 |
+| Operational transparency | 78.6 |
+| Developer ergonomics | 68.5 |
+| Access clarity | 61.7 |
 
-**Agent readiness 70.5** — agent-native
+**Agent readiness 65.5** — agent-native
 
 | Agent-readiness dimension | Result |
 |---|---|
 | Spec Presence | yes |
-| Agentic Access | unknown |
-| Reversibility Documented | — |
-| MCP Server | documented (partial credit) |
+| Agentic Access | derived (partial credit) |
+| Reversibility Documented | verified |
+| MCP Server | — |
 | Auth Clarity | served (partial credit) |
 | Idempotency | verified |
 | Error Semantics | verified |
 | OpenAPI Examples | verified |
 | Rate Limit Signal | documented (partial credit) |
 | Event Surface Described | verified |
-| Agent Skills | unknown |
+| Agent Skills | derived (partial credit) |
 | Well Known Catalog | yes |
 | Consent Identity | — |
 | Agent Card | — |
@@ -257,7 +253,7 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Markdown Negotiation | na |
 | Unattended Agent Grants | na |
 
-**Regulatory alignment 37.3** — Horizontal (data, software, accessibility, platform)
+**Regulatory alignment 59.1** — Horizontal (data, software, accessibility, platform)
 
 The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/grades-com/](https://apis.io/providers/grades-com/).
 
